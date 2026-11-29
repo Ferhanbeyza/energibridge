@@ -1,0 +1,7 @@
+senaryo,a,b,ort_a_j,ort_b_j,fark_%,cohen_d,welch_p,mann_whitney_p
+s1_siralama,bubble,quick,9.744771,1.888875,415.903363,18.903826,0.000771,0.1
+s1_siralama,bubble,yerlesik,9.744771,1.474406,560.92866,17.322583,8.4e-05,0.1
+s1_siralama,quick,yerlesik,1.888875,1.474406,28.110942,1.429366,0.185033,0.2
+s2_veri_yapisi,liste,kume,14.103516,1.988627,609.208655,17.431879,0.000856,0.1
+s3_bekleme,mesgul,uyku,35.797139,21.133606,69.38491,2.908135,0.064458,0.1
+s4_paralellik,tek,coklu,24.414062,21.084137,15.793511,0.99545,0.512734,0.8

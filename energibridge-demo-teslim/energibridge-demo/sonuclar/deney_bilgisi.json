@@ -1,0 +1,17 @@
+{
+  "tarih": "2026-11-29T15:56:58",
+  "platform": "Windows (Intel işlemci)",
+  "islemci": "Intel",
+  "tekrar": 3,
+  "dinlenme_s": 2,
+  "isinma_s": 5,
+  "aralik_ms": 100,
+  "hizli": true,
+  "senaryolar": [
+    "s1_siralama",
+    "s2_veri_yapisi",
+    "s3_bekleme",
+    "s4_paralellik"
+  ],
+  "not": "Bu dosya, paylaşılan olcumler.csv için sonradan yazıldı; calistir.py tekrar çalıştırılınca kendisi üretir."
+}
